@@ -48,11 +48,11 @@ Hoje, o InstaPy é um fóssil digital. E serve como aviso: **na algocracia, não
 
 **A ironia é brutal: quanto mais perto a gente tenta ficar do algoritmo, mais longe a gente fica da realidade (e da Terra redonda).**
 
-Este repositório é um manifesto contra a ditadura algorítmica. Uma chamada para voltarmos a criar para *p
+Este repositório é um manifesto contra a ditadura algorítmica. Uma chamada para voltarmos a criar *para
+pessoas*, não para robôs.
 
-essoas*, não para robôs.
 
-Bem-vindo à resistência. 🫡
+
 
 ---
 
